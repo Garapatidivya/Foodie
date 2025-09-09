@@ -1,0 +1,44 @@
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.footer h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ff4d4d;
+}
+
+.footer p {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #ccc;
+}
+
+.footer .social-links {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer .social-links a {
+  color: #ff4d4d;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: #ffb347;
+}
+
+.footer .copyright {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #aaa;
+}

@@ -1,0 +1,54 @@
+/* src/App.css */
+
+/* Smooth scrolling for links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar link hover effect */
+nav ul li a {
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ef4444; /* Tailwind red-500 */
+}
+
+/* Order Now button text center */
+button a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+/* Mobile menu link hover */
+.md:hidden a:hover {
+  color: #ef4444;
+}
+
+/* Add spacing under navbar for content */
+body {
+  padding-top: 80px; /* adjust based on navbar height */
+}
+
+/* src/Global.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('./assets/back.jpg');
+  background-size: cover;   /* Cover the entire page */
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: #fff;  /* Default text color over image */
+}
+
+section {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent background for readability */
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
